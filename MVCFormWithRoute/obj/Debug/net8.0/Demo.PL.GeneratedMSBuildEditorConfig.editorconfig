@@ -1,0 +1,153 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Demo.PL
+build_property.RootNamespace = Demo.PL
+build_property.ProjectDir = A:\Material\asp.net C39\2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001\Problem solving\MVCFormWithRout\MVCFormWithRoute\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = A:\Material\asp.net C39\2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001\Problem solving\MVCFormWithRout\MVCFormWithRoute
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Account/CheckYourInbox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxDaGVja1lvdXJJbmJveC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Account/ForgetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3JnZXRQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Account/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Department/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Department/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Department/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Department/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVwYXJ0bWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Employee/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Employee/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Employee/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Employee/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Employee/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Role/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Role/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Role/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Role/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Role/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm9sZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Shared/_AuthLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BdXRoTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/User/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/User/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/User/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/User/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[A:/Material/asp.net C39/2_MVC_Course_Ahmed_Elgendy-20230715T131109Z-001/Problem solving/MVCFormWithRout/MVCFormWithRoute/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-717xabic2n

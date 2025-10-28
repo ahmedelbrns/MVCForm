@@ -1,0 +1,93 @@
+﻿@model EmployeeDeleteViewModel
+
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Delete</h1>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>Employee</h4>
+    <hr />
+
+
+    <div class="row">
+        <div class="col-md-4">
+            <form asp-action="Delete" method="post">
+                @if (@Model.ImageName is not null)
+                {
+                    <div class="from-group">
+                        <img src="~/Files/Images/@Model.ImageName" class="rounded" width="100" height="100" />
+                        <br />
+                        <input asp-for="ImageName" readonly class="form-control" />
+                    </div>
+                }
+
+                <div class="form-group">
+                    <label asp-for="Id" class="control-label"></label>
+                    <input readonly asp-for="Id" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Name" class="control-label"></label>
+                    <input readonly asp-for="Name" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Age" class="control-label"></label>
+                    <input readonly asp-for="Age" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Address" class="control-label"></label>
+                    <input readonly asp-for="Address" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Salary" class="control-label"></label>
+                    <input readonly asp-for="Salary" class="form-control" />
+                </div>
+                <div class="form-group form-check">
+                    <label class="form-check-label">
+                        <input readonly class="form-check-input" asp-for="IsActive" /> @Html.DisplayNameFor(model => model.IsActive)
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Email" class="control-label"></label>
+                    <input readonly asp-for="Email" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="PhoneNumber" class="control-label"></label>
+                    <input readonly asp-for="PhoneNumber" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <input type="submit" value="Delete" class="btn btn-danger" /> |
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div>
+        <a asp-action="Index">Back to List</a>
+    </div>
+    
+    @* <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="Name" />
+        <input type="hidden" asp-for="Age" />
+        <input type="hidden" asp-for="Address" />
+        <input type="hidden" asp-for="Salary" />
+        <input type="hidden" asp-for="IsActive" />
+        <input type="hidden" asp-for="Email" />
+        <input type="hidden" asp-for="PhoneNumber" />
+        <input type="hidden" asp-for="HireDate" />
+        <input type="hidden" asp-for="CreationDate" />
+        <input type="hidden" asp-for="ImageName" />
+        <input type="hidden" asp-for="DepartmentId" />
+
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </form> *@
+</div>
+
+
+
+

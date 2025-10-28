@@ -1,0 +1,155 @@
+﻿@using Demo.BLL.Interfaces
+@model EmployeeViewModel
+@* @inject IDepartmentRepository _departmentRepository *@
+@inject IUnitOfWork _unitOfWork
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    //SelectList2
+    var departments = new SelectList(_unitOfWork.DepartmentRepository.GetAllAsync().Result, "Id", "Name");
+    // var departments = new SelectList(ViewBag.DepartmentsList, "Id", "Name");
+
+}
+
+<h1>Create</h1>
+
+<h4>Employee</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <!--image1-->
+        <form asp-action="Create" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                @* <span asp-validation-for="Name" class="text-danger"></span> *@
+            </div>
+            <!-- image1 -->
+          <div class="form-group">
+                <label asp-for="Image" class="control-label"></label>
+                <input asp-for="Image" type="file" class="form-control" />
+                <span asp-validation-for="Image" class="text-danger"></span>
+            </div>
+            <!-- image2 -->
+            <!--
+            <div class="mb-3">
+                <label asp-for="Image" class="form-label">
+                    <i class="bi bi-image"></i> Employee Photo
+                </label>
+                <input asp-for="Image" class="form-control" type="file" accept="image/*" id="imageInput" />
+                <span asp-validation-for="Image" class="text-danger"></span>
+                <div class="form-text">Accepted formats: JPG, PNG, GIF (Max 5MB)</div>
+            </div>
+            -->
+            <!-- Image Preview -->
+                        <!--
+            <div class="mb-3">
+                <div class="border rounded p-2 text-center" style="min-height: 200px; background-color: #f8f9fa;">
+                    <img id="imagePreview" src="#" alt="Image Preview" class="img-fluid rounded" style="max-height: 200px; display: none;" />
+@*                     <div id="previewPlaceholder" class="d-flex align-items-center justify-content-center" style="height: 200px;">
+                        <span class="text-muted">
+                            <i class="bi bi-image" style="font-size: 3rem;"></i>
+                            <br />Image Preview
+                        </span>
+                    </div> *@
+                </div>
+            </div>
+                        -->
+
+            <div class="form-group">
+                <label asp-for="Age" class="control-label"></label>
+                <input asp-for="Age" class="form-control" />
+                <span asp-validation-for="Age" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Address" class="control-label"></label>
+                <input asp-for="Address" class="form-control" />
+                <span asp-validation-for="Address" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Salary" class="control-label"></label>
+                <input asp-for="Salary" class="form-control" />
+                <span asp-validation-for="Salary" class="text-danger"></span>
+            </div>
+           
+            
+
+            @* //selectlist1 *@
+           @*  <div class="mb-3">
+                <label asp-for="DepartmentId" class="form-label">Department</label>
+                <select asp-for="DepartmentId" asp-items="ViewBag.Departments" class="form-select">
+                    <option disabled selected value="">-- Select Department --</option>
+                </select>
+                <span asp-validation-for="DepartmentId" class="text-danger"></span>
+            </div> *@
+
+            @* //selectlist2 *@
+            <div class="mb-3">
+                <label asp-for="DepartmentId" class="form-label">Department</label>
+                <select asp-for="DepartmentId" asp-items="@departments" class="form-select">
+                    <option disabled selected value="">-- Select Department --</option>
+                </select>
+                <span asp-validation-for="DepartmentId" class="text-danger"></span>
+
+            </div>
+
+
+
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="IsActive" /> @Html.DisplayNameFor(model => model.IsActive)
+                </label>
+            </div>
+            <div class="form-group">
+                <label asp-for="Email" class="control-label"></label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PhoneNumber" class="control-label"></label>
+                <input asp-for="PhoneNumber" class="form-control" />
+                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+        ///// Image Preview Script
+        ///// <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+         ///
+        ///// <script>
+        /////     // Image preview
+        /////     document.getElementById('imageInput').addEventListener('change', function(e) {
+        /////         const file = e.target.files[0];
+        /////         const preview = document.getElementById('imagePreview');
+        /////         const placeholder = document.getElementById('previewPlaceholder');
+         ///
+        /////         if (file) {
+        /////             const reader = new FileReader();
+         ///
+        /////             reader.onload = function(e) {
+        /////                 preview.src = e.target.result;
+        /////                 preview.style.display = 'block';
+        /////                 placeholder.style.display = 'none';
+        /////             }
+         ///
+        /////             reader.readAsDataURL(file);
+        /////         } else {
+        /////             preview.style.display = 'none';
+        /////             placeholder.style.display = 'flex';
+        /////         }
+        /////     });
+        ///// </script>
+    }
+}

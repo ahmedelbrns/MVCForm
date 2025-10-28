@@ -1,0 +1,27 @@
+﻿@model Demo.DAL.Models.Department
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    ViewData["Title"] = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Details</h1>
+
+<div class="form-group">
+    <label asp-for="Name" class="col-form-label"></label>
+    <input readonly asp-for="Name" class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="Code" class="col-form-label"></label>
+    <input readonly asp-for="Code" class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="DateOfCreation" class="col-form-label"></label>
+    <input readonly asp-for="DateOfCreation" class="form-control" />
+</div>
+
+<div class="form-group mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-secondar border-dark">Edit</a>
+    <a asp-action="Index" class="btn btn-light border-dark">Back to List</a>
+</div>

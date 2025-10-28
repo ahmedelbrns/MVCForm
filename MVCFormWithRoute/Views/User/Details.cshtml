@@ -1,0 +1,36 @@
+﻿@* @model AppUser *@
+@model UserViewModel
+@{
+    ViewData["Title"] = "Details";
+}
+
+<div class="form-group">
+    <label asp-for="@Model.Id" class="col-form-label"></label>
+    <input readonly asp-for="@Model.Id" class="form-control" />
+</div>
+
+<div class="form-group">
+    <label asp-for="@Model.FName" class="col-form-label"></label>
+    <input readonly asp-for="@Model.FName" class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="@Model.LName" class="col-form-label"></label>
+    <input readonly asp-for="@Model.LName" class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="@Model.PhoneNumber" class="col-form-label"></label>
+    <input readonly asp-for="@Model.PhoneNumber" class="form-control" />
+</div>
+
+
+<div class="form-group">
+    <label asp-for="@Model.Email" class="col-form-label"></label>
+    <input readonly asp-for="@Model.Email" class="form-control" />
+</div>
+
+
+<div class="form-group mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-secondar border-dark">Edit</a>
+    <a asp-action="Index" class="btn btn-light border-dark">Back to List</a>
+</div>
+
